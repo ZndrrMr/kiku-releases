@@ -1,8 +1,21 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" standalone="yes"?>
+<!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
---><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+-->
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Kiku</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Sun, 13 Dec 2026 09:36:46 -0500</pubDate>
+            <link>https://github.com/ZndrrMr/kiku-releases</link>
+            <sparkle:version>313</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Kiku for Mac gets the same update as iPhone and iPad.
+]]></description>
+            <enclosure url="https://github.com/ZndrrMr/kiku-releases/releases/download/v1.0-313/Kiku-1.0-313.dmg" length="56380386" type="application/octet-stream" sparkle:edSignature="lzhHQ4O5NWA226J+IqlxTLwbjcUhKstQHEFTyZkITTat500huCLuFk3SPhUtgD364JI4MoA0luESV2Q5a0h1AQ=="/>
+        </item>
         <item>
             <title>1.0</title>
             <pubDate>Mon, 16 Nov 2026 15:34:10 -0500</pubDate>
@@ -17,10 +30,11 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
 - Narration progress now syncs between devices in account mode.
 - Includes everything in 309.
 ]]></description>
-            <enclosure url="https://github.com/ZndrrMr/kiku-releases/releases/download/v1.0-310/Kiku-1.0-310.dmg" length="47714572" type="application/octet-stream" sparkle:edSignature="PG1JnJi4wscn+ndbdUmBFqJYIArauPK5+WpkShnbdSEMtoM4PgbHz8lP4GJESqqKlt8ORfJAKXDfCpWmbJXMDg=="></enclosure>
+            <enclosure url="https://github.com/ZndrrMr/kiku-releases/releases/download/v1.0-310/Kiku-1.0-310.dmg" length="47714572" type="application/octet-stream" sparkle:edSignature="PG1JnJi4wscn+ndbdUmBFqJYIArauPK5+WpkShnbdSEMtoM4PgbHz8lP4GJESqqKlt8ORfJAKXDfCpWmbJXMDg=="/>
         </item>
     </channel>
-</rss><!-- sparkle-signatures:
-edSignature: 9gpUADCrxwdyKqvOpLwVuYhL3qNpGbLeicyDc2BxF6B9/0XUoC8ZumfnWvh3Vno/0hl6BT29YF/cFpRySQX4Dg==
-length: 1772
+</rss>
+<!-- sparkle-signatures:
+edSignature: t45CXeLvNbmunK0ihLGw1CKV6pY//GuX8VvVxmJn6BtFkHem4uQdIq9DOoDVmNulpU2mqdB6DZTaHaXGLdz0Bw==
+length: 2568
 -->
