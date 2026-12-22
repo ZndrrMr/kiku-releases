@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kiku</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 22 Dec 2026 13:07:31 -0500</pubDate>
+            <link>https://github.com/ZndrrMr/kiku-releases</link>
+            <sparkle:version>314</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[New libraries stay on your device, deleting a cloned voice also deletes it at Inworld, and Kiku waits for a slow iCloud instead of showing an old list.
+]]></description>
+            <enclosure url="https://github.com/ZndrrMr/kiku-releases/releases/download/v1.0-314/Kiku-1.0-314.dmg" length="56798095" type="application/octet-stream" sparkle:edSignature="Bs29KxUKrI1MR2kT0lUC+jxKjovI1MIgd4fhQSrSmnMiXtMh5k8tiZKaP/lgIo+MlfYQMHIOkOHfVKYzuwg+AA=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Sun, 13 Dec 2026 09:36:46 -0500</pubDate>
             <link>https://github.com/ZndrrMr/kiku-releases</link>
             <sparkle:version>313</sparkle:version>
@@ -35,6 +46,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: t45CXeLvNbmunK0ihLGw1CKV6pY//GuX8VvVxmJn6BtFkHem4uQdIq9DOoDVmNulpU2mqdB6DZTaHaXGLdz0Bw==
-length: 2568
+edSignature: A1Bxe/Th6B4gQJk2GxR55YYomp6z5oOeS7YzoEtTvjbHq+bOBx6vEOoNeDv8TZGDE456vg88oOUsymQ+YWAvAg==
+length: 3470
 -->
