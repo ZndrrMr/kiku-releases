@@ -7,6 +7,17 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Kiku</title>
         <item>
             <title>1.0</title>
+            <pubDate>Tue, 22 Dec 2026 18:12:54 -0500</pubDate>
+            <link>https://github.com/ZndrrMr/kiku-releases</link>
+            <sparkle:version>315</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.2</sparkle:minimumSystemVersion>
+            <description sparkle:format="plain-text"><![CDATA[Moving your library to your Kiku account is steadier when several devices do it, your listening place is kept on all of them, and after you delete your account Kiku asks you to reopen it.
+]]></description>
+            <enclosure url="https://github.com/ZndrrMr/kiku-releases/releases/download/v1.0-315/Kiku-1.0-315.dmg" length="56860960" type="application/octet-stream" sparkle:edSignature="4NM7xZexY9KanjZ2OrGQkyvMG/mP5/kYOrLAX/Ba2lz/jRbWNaS+OiWgXsrlrdyTsEUnOaUYmJqEjR4QXRhgBQ=="/>
+        </item>
+        <item>
+            <title>1.0</title>
             <pubDate>Tue, 22 Dec 2026 13:07:31 -0500</pubDate>
             <link>https://github.com/ZndrrMr/kiku-releases</link>
             <sparkle:version>314</sparkle:version>
@@ -46,6 +57,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: A1Bxe/Th6B4gQJk2GxR55YYomp6z5oOeS7YzoEtTvjbHq+bOBx6vEOoNeDv8TZGDE456vg88oOUsymQ+YWAvAg==
-length: 3470
+edSignature: A13kEgj9iPrsWa0YXZ2eAR05lLqjwNTMuPZgMRnFnCUrEu+A+oD4LPfMPTdbcyLwmeOAEw6qUarhvx7aYHqJCA==
+length: 4408
 -->
